@@ -1,0 +1,11 @@
+# Temporary PowerPoint lock files
+~$*
+~$*.pptx
+
+# Large presentation files (optional, un-comment if you don't want pptx in git)
+# *.pptx
+
+# Logs & temp files
+*.log
+node_modules/
+.DS_Store
